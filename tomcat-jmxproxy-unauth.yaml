@@ -11,7 +11,7 @@ info:
     injection (writing attacker-controlled JSP files to disk).
   reference:
     - https://tomcat.apache.org/tomcat-9.0-doc/manager-howto.html#Using_the_JMX_Proxy_Servlet
-    - https://github.com/4ra1n/tomcat-jmxproxy-rce-exp
+    - https://web.archive.org/web/20220625024627/https://github.com/4ra1n/tomcat-jmxproxy-rce-exp
   tags: tomcat,jmx,rce,misconfig,critical
   metadata:
     max-request: 1
