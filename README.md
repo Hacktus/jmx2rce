@@ -22,6 +22,20 @@ go build -o jmx2rce jmx2rce.go
 ./jmx2rce -h
 ```
 
+## Nuclei Template
+
+A nuclei template is included for mass scanning. Detects unauthenticated JMX proxy access and extracts the Tomcat version.
+
+```bash
+nuclei -t tomcat-jmxproxy-unauth.yaml -l targets.txt
+```
+
+Single host:
+
+```bash
+nuclei -t tomcat-jmxproxy-unauth.yaml -u https://target.com
+```
+
 ## Usage
 
 ### Scan for Vulnerable Hosts
